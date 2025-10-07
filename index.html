@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta name="description" content="Ingeniero de software centrado en sistemas y automatización. Construyo soluciones robustas, mantenibles y accesibles." />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfolio · GitHub" />
+    <meta property="og:description" content="Ingeniero de software centrado en sistemas y automatización. Construyo soluciones robustas, mantenibles y accesibles." />
+    <meta property="og:image" content="66015195.png" />
+    <link rel="icon" href="66015195.png" type="image/png" />
+    <link rel="shortcut icon" href="66015195.png" type="image/png" />
+    <link rel="apple-touch-icon" href="66015195.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header container">
+      <nav class="nav">
+        <a class="brand" href="#" aria-label="Inicio">
+          <img src="66015195.png" alt="Logo" class="brand-logo" />
+        </a>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="#proyectos">Proyectos</a>
+          <a class="btn" target="_blank" rel="noreferrer" href="https://github.com/re-3v0lv3d">Ver GitHub</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero container" id="inicio">
+        <div class="hero-content">
+          <h1>Hola, soy <span class="accent">Christian Contreras</span></h1>
+          <p class="aka">también conocido como <strong>re-3v0lv3d</strong></p>
+          <p class="lead">Ingeniero de software centrado en sistemas y automatización.<br />Construyo soluciones robustas, mantenibles y accesibles.</p>
+          <div class="cta">
+            <a class="btn" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="https://github.com/re-3v0lv3d?tab=repositories" target="_blank" rel="noreferrer">Repos en GitHub</a>
+          </div>
+          
+          <figure class="testimonial">
+            <blockquote>
+              “Entrega a tiempo y código limpio; capta rápido los requisitos y propone mejoras.”
+            </blockquote>
+            <figcaption>— Cliente/colaborador</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “Excelente comunicación y foco en la calidad. Automatizó procesos que ahorran horas al equipo.”
+            </blockquote>
+            <figcaption>— Responsable de producto</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “Diagnostica rápido y propone soluciones escalables. Muy recomendable para proyectos críticos.”
+            </blockquote>
+            <figcaption>— Tech Lead</figcaption>
+          </figure>
+          <div class="badges">
+            <span class="badge">Respuesta habitual < 24h</span>
+            <span class="badge badge-outline">Disponible para proyectos freelance/colaboraciones</span>
+          </div>
+          
+        </div>
+        <div class="hero-card">
+          <div class="card">
+            <div class="explorer" role="tree" aria-label="Stack actual">
+              <div class="explorer-toolbar">
+                <span class="crumb">/</span>
+                <span class="crumb">stack</span>
+              </div>
+              <div class="explorer-head">
+                <span>Nombre</span>
+                <span>Tipo</span>
+                <span>Tamaño</span>
+              </div>
+              <div class="row" role="treeitem" aria-expanded="true" data-level="0" data-type="carpeta">
+                <span class="cell name-cell"><span class="twisty">▼</span><span class="icon">📁</span><span class="name">stack</span></span>
+                <span class="cell type-cell">Carpeta</span>
+                <span class="cell size-cell">—</span>
+              </div>
+              <div class="row indent" role="treeitem" aria-expanded="true" data-level="1" data-type="carpeta">
+                <span class="cell name-cell"><span class="twisty">▼</span><span class="icon">📁</span><span class="name">lenguajes</span></span>
+                <span class="cell type-cell">Carpeta</span>
+                <span class="cell size-cell">—</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"Python","desc":"Scripting, automatización, CLI, scraping, APIs, data utils."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">python.py</span></span>
+                <span class="cell type-cell">Archivo Python</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"C","desc":"Sistemas, bajo nivel, optimización, utilidades POSIX."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">c.c</span></span>
+                <span class="cell type-cell">Archivo C</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"C++","desc":"Aplicaciones de alto rendimiento, herramientas, librerías modernas."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">cpp.cpp</span></span>
+                <span class="cell type-cell">Archivo C++</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"Bash","desc":"Automatización en Unix/Linux, scripts de despliegue y tooling."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">bash.sh</span></span>
+                <span class="cell type-cell">Script Bash</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"JavaScript","desc":"Interactividad web, tooling y pequeñas utilidades."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">javascript.js</span></span>
+                <span class="cell type-cell">Archivo JS</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"HTML/CSS","desc":"Maquetación accesible, diseños responsive y componentes UI."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">html+css</span></span>
+                <span class="cell type-cell">Marcado/Estilos</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent" role="treeitem" aria-expanded="true" data-level="1" data-type="carpeta">
+                <span class="cell name-cell"><span class="twisty">▼</span><span class="icon">📁</span><span class="name">runtime</span></span>
+                <span class="cell type-cell">Carpeta</span>
+                <span class="cell size-cell">—</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"Node.js","desc":"Runtimes, scripts y utilidades backend ligeras."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">node.js</span></span>
+                <span class="cell type-cell">Runtime</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+              <div class="row indent" role="treeitem" aria-expanded="true" data-level="1" data-type="carpeta">
+                <span class="cell name-cell"><span class="twisty">▼</span><span class="icon">📁</span><span class="name">frameworks</span></span>
+                <span class="cell type-cell">Carpeta</span>
+                <span class="cell size-cell">—</span>
+              </div>
+              <div class="row indent2" role="treeitem" data-level="2" data-type="archivo" data-size="~1 KB" data-detail='{"title":"React","desc":"SPAs y componentes reutilizables cuando aporta valor."}'>
+                <span class="cell name-cell"><span class="twisty"> </span><span class="icon">📄</span><span class="name">react.jsx</span></span>
+                <span class="cell type-cell">Framework</span>
+                <span class="cell size-cell">~1 KB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Modal de detalle del explorador -->
+        <div class="modal hidden" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true">
+          <div class="modal-backdrop" data-close></div>
+          <div class="modal-content" role="document">
+            <button class="modal-close" type="button" aria-label="Cerrar" data-close>×</button>
+            <h3 id="detail-title">Título</h3>
+            <p id="detail-desc">Descripción</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section class="projects container" id="proyectos">
+        <h2>Proyectos destacados</h2>
+        <div class="grid">
+          <article class="project">
+            <h3>ADBuster</h3>
+            <p>Multitool para gestionar cualquier dispositivo Android vía ADB con interfaz de menú. Python + ADB, soporte USB/Wi‑Fi y utilidades como scrcpy.</p>
+            <div class="actions">
+              <a class="btn" target="_blank" rel="noreferrer" href="https://github.com/re-3v0lv3d/ADBuster">Ver proyecto</a>
+              <a class="btn btn-ghost" target="_blank" rel="noreferrer" href="https://github.com/re-3v0lv3d/ADBuster">Código</a>
+            </div>
+          </article>
+          <article class="project">
+            <h3>VibeSinc</h3>
+            <p>App Android que monitorea el ruido ambiental y ajusta el volumen automáticamente según dB. Kotlin, servicios en primer plano y notificaciones.</p>
+            <div class="actions">
+              <a class="btn" target="_blank" rel="noreferrer" href="https://github.com/re-3v0lv3d/VibeSinc">Ver proyecto</a>
+              <a class="btn btn-ghost" target="_blank" rel="noreferrer" href="https://github.com/re-3v0lv3d/VibeSinc">Código</a>
+            </div>
+          </article>
+          <article class="project">
+            <h3>Tienda Vinogenes</h3>
+            <p>E‑commerce de vinos con catálogo y compra online. Enlace directo al sitio en producción.</p>
+            <div class="actions">
+              <a class="btn" target="_blank" rel="noreferrer" href="https://tienda.vinogenes.es">Visitar</a>
+              <a class="btn btn-ghost" target="_blank" rel="noreferrer" href="https://tienda.vinogenes.es">Ver sitio</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section class="contact container" id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Colaboramos? Escríbeme a <a href="mailto:contreraschris0799@gmail.com">contreraschris0799@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>© <span id="year"></span> re-3v0lv3d. <a href="https://github.com/re-3v0lv3d" target="_blank" rel="noreferrer">GitHub</a></p>
+    </footer>
+
+    <script>
+      // Año dinámico
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Explorador funcional: expandir carpetas y doble clic para ver detalles
+      const explorer = document.querySelector('.explorer');
+      const modal = document.getElementById('detail-modal');
+      const titleEl = document.getElementById('detail-title');
+      const descEl = document.getElementById('detail-desc');
+
+      function toggleChildren(rowEl) {
+        const level = Number(rowEl.dataset.level || 0);
+        let next = rowEl.nextElementSibling;
+        let expanded = rowEl.getAttribute('aria-expanded') === 'true';
+        // toggle indicators
+        const icon = rowEl.querySelector('.icon');
+        const twisty = rowEl.querySelector('.twisty');
+        if (icon && icon.textContent.includes('📁')) icon.textContent = expanded ? '📁' : '📂';
+        if (twisty) twisty.textContent = expanded ? '▶' : '▼';
+        rowEl.setAttribute('aria-expanded', (!expanded).toString());
+        while (next) {
+          const nextLevel = Number(next.dataset.level || 0);
+          if (nextLevel <= level) break;
+          if (nextLevel === level + 1) {
+            next.style.display = expanded ? '' : 'none';
+          }
+          // when collapsing, hide deeper children as well
+          if (!expanded && nextLevel > level + 1) {
+            next.style.display = 'none';
+          }
+          next = next.nextElementSibling;
+        }
+      }
+
+      function openDetail(detail) {
+        if (!detail) return;
+        try {
+          const data = typeof detail === 'string' ? JSON.parse(detail) : detail;
+          titleEl.textContent = data.title || 'Detalle';
+          descEl.textContent = data.desc || '';
+          modal.classList.remove('hidden');
+          modal.setAttribute('aria-hidden', 'false');
+        } catch (_) { /* ignore */ }
+      }
+
+      explorer?.addEventListener('dblclick', (e) => {
+        const row = e.target.closest('.row');
+        if (!row) return;
+        const isFolder = row.dataset.type === 'carpeta';
+        if (isFolder) {
+          toggleChildren(row);
+        } else {
+          const detail = row.getAttribute('data-detail');
+          openDetail(detail);
+        }
+      });
+
+      modal?.addEventListener('click', (e) => {
+        if (e.target.hasAttribute('data-close')) {
+          modal.classList.add('hidden');
+          modal.setAttribute('aria-hidden', 'true');
+        }
+      });
+    </script>
+  </body>
+  </html>
+
+
